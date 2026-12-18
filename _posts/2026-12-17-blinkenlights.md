@@ -137,3 +137,15 @@ The funny part: claude got excited saying I should report this to [AAVSO's regis
 </figure>
 
 How we know: we followed the streak for 21 hours across two chips, and worked out its orbit from that alone. TESS circles the Earth while it watches, so the slight bend in the streak's path gives away how far off the thing is. The orbit that came out matched one entry in [Bill Gray's list of distant space junk](https://www.projectpluto.com/pluto/mpecs/pseudo.htm), and his numbers for the booster put it within a few arcminutes of our streak the whole way across.
+
+<a id="one-more-thing"></a>
+
+**UPDATE 2, columbo voice:** *And just one more thing...* the booster is blinking too. Zoom in on the streak and it's a string of beads:
+
+<figure>
+  <a href="#imgBeads"><img src="/images/tess/streak-beads.png" class="thumbnail" alt="Three close-ups of the booster's streak, one per 30-minute exposure, each a row of seven or eight bright beads about four minutes apart." /></a>
+  <a href="#" class="lightbox" id="imgBeads"><img src="/images/tess/streak-beads.png" alt="The booster's streak as a string of beads" /></a>
+  <figcaption>Three 30-minute exposures in a row, each turned level, with the stars subtracted. Left to right is time.</figcaption>
+</figure>
+
+It's tumbling, and it flashes once every 239 seconds as it catches the sun. Marco Langbroek, who tracks this kind of distant junk, clocked the same booster at [423 seconds in September 2015](https://sattrackcam.blogspot.com/2015/09/the-tumble-periodicity-of-change-3.html) and [364 seconds that December](https://sattrackcam.blogspot.com/2015/12/something-fuel-leak-happened-to-change.html), so it kept speeding up. In a post called blinkenlights, even the space junk blinks.
