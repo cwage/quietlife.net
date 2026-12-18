@@ -45,7 +45,7 @@ Then I turned our eye to comets and claude suggested that Comet 46P/Wirtanen wou
   <video loop muted playsinline controls preload="none" data-inview poster="/images/tess/blinker-field-labelled.jpg" aria-label="Comet 46P/Wirtanen crossing a field of flickering stars seen by TESS, 2018-09-22 to 2018-10-14. A yellow circle near the top marks one blinking star.">
     <source src="/images/tess/blinker-field-labelled.mp4" type="video/mp4" />
   </video>
-  <figcaption>Comet 46P/Wirtanen, TESS, 2018-09-22 to 10-14, one exposure an hour, 521 of them. The stars' steady light is turned down by 96%. The yellow circle up top is what this post is about. The asteroid 350 Ornamenta wanders in at the bottom on October 5. The streak in the box on September 28 matches no asteroid or spacecraft we could check.</figcaption>
+  <figcaption>Comet 46P/Wirtanen, TESS, 2018-09-22 to 10-14, one exposure an hour, 521 of them. The stars' steady light is turned down by 96%. The yellow circle up top is what this post is about. The asteroid 350 Ornamenta wanders in at the bottom on October 5. <s>The streak in the box on September 28 matches no asteroid or spacecraft we could check.</s> <a href="#update">Update: we figured out what it is.</a></figcaption>
 </figure>
 
 Pretty striking on its own, but I quickly wondered (as you probably do as well) about all the blinking stars. I've learned from past projects when doing all this kind of stacking, subtracting, animating, etc, not to get too excited about things.. Lots of artifacts crop up -- the weird stationary asteroid-lookin blob is actually just a few dead pixels stacking into an artifact, the weird streak like a satellite is actually just a hot pixel stacking into a line and so on. But I asked claude nonetheless: what's the object moving in slow at the bottom (asteroid), and the weird streak in the right half 4 seconds in (literally no idea), but more importantly: what's with all the blinkenlights?
@@ -125,3 +125,15 @@ Kinda? I guess? Other people already had pieces of it:
 As far as we can tell, nobody had noticed that it's two stars eclipsing each other.
 
 The funny part: claude got excited saying I should report this to [AAVSO's registry of variable stars](https://vsx.aavso.org/), so I went to look, only to find that they had just recently [closed sign-ups](https://aavso.org/blog/preparing-for-vsx-2-0/) for now while they get a new version ready, presumably swamped by all the other nerds out there doing precisely this (on purpose, and not by accident). Still pretty neat though!
+
+<a id="update"></a>
+
+**UPDATE:** The "idk??" streak in the comet video has a name. It's the booster from [Chang'e 3](https://en.wikipedia.org/wiki/Chang%27e_3), the Chinese mission that put a lander and rover on the Moon in December 2013. The spent rocket stage has been looping around the Earth ever since, on a huge month-long orbit that swings out to about 700,000 km, nearly twice as far as the Moon. When TESS caught it, it was about 165,000 km from the spacecraft.
+
+<figure>
+  <a href="#imgBooster"><img src="/images/tess/streak-change3.jpg" class="thumbnail" alt="A thin straight line crossing two TESS star fields from right to left, ticked every three hours from 15:00 on September 27 to 09:00 on September 28, 2018." /></a>
+  <a href="#" class="lightbox" id="imgBooster"><img src="/images/tess/streak-change3.jpg" alt="The booster's 21-hour streak across two TESS chips" /></a>
+  <figcaption>The booster's whole path across two of TESS's chips, 2018-09-27 14:14 to 09-28 11:44 UTC. A composite: the stars are one still picture, and the line is the streak from each 30-minute exposure added on top. The break near 04:45 is one exposure we couldn't measure.</figcaption>
+</figure>
+
+How we know: we followed the streak for 21 hours across two chips, and worked out its orbit from that alone. TESS circles the Earth while it watches, so the slight bend in the streak's path gives away how far off the thing is. The orbit that came out matched one entry in [Bill Gray's list of distant space junk](https://www.projectpluto.com/pluto/mpecs/pseudo.htm), and his numbers for the booster put it within a few arcminutes of our streak the whole way across. The video still says "idk??", and it's staying that way.
