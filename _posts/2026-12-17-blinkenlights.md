@@ -41,7 +41,7 @@ Pretty cool!
 
 Then I turned our eye to comets and claude suggested that Comet 46P/Wirtanen would probably be in view and make for a cool animation. And it did!
 
-<figure>
+<figure id="comet-video">
   <video loop muted playsinline controls preload="none" data-inview poster="/images/tess/blinker-field-labelled.jpg" aria-label="Comet 46P/Wirtanen crossing a field of flickering stars seen by TESS, 2018-09-22 to 2018-10-14. A yellow circle near the top marks one blinking star.">
     <source src="/images/tess/blinker-field-labelled.mp4" type="video/mp4" />
   </video>
