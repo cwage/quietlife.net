@@ -16,7 +16,6 @@ gem "minima", "~> 2.5"
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
-  gem "jekyll-commonmark"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
@@ -32,6 +31,3 @@ gem "wdm", "~> 0.1.1", :platforms => [:windows]
 gem 'webrick'
 
 gem 'jekyll-paginate'
-
-# Add CommonMark dependencies
-gem 'commonmarker'

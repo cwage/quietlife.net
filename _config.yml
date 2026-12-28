@@ -9,14 +9,17 @@ description:         'What we honor as prudence in our elders is simply panic in
 url:                 https://quietlife.net
 baseurl: /
 paginate:            5
-plugins: [jekyll-paginate, jekyll-commonmark]
+plugins: [jekyll-paginate]
 include: [".well-known", "images"]
 
-# Markdown
-markdown: CommonMark
-commonmark:
-  options: ["SMART", "FOOTNOTES", "UNSAFE"]
-  extensions: ["strikethrough", "autolink", "table"]
+# Match the Markdown settings used by GitHub Pages when publishing from master.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  gfm_quirks: paragraph_end
+  syntax_highlighter_opts:
+    default_lang: plaintext
 
 # About/contact
 author:
