@@ -17,7 +17,6 @@ tags:
 Neither of these are the case. What we have, here, are two unique albums, worlds apart, that together represent very well what we know of the Outkast universe. Both are spectacular. It wouldn't be fair to review these albums strictly in comparison with one another. But, they were packaged together, so comparison is inevitable. I'll do both.  
 <!--more-->
 
-  
 **The Love Below**  
 **Andre 3000**  
 <img src="http://quietlife.net/images/andre3000-real.jpg" style="float: right; padding-left: 10px; border: 0px;" />
@@ -32,7 +31,8 @@ You could do a lot of comparing to Prince, but I think that's only for lack of a
 
 When Andre 3000 **does** rhyme on this album you wonder why he ever quit. It's tight, fast, and furious. Blink and you'll miss it. Also, I am tempted to say I catch a bit of influence in his vocal meter these days from his work with Slick Rick, but maybe that's just my imagination.
 
-<img src="http://quietlife.net/images/bigboi.jpg" style="float: left; padding-right: 10px; border: 0px;" />  
+<img src="http://quietlife.net/images/bigboi.jpg" style="float: left; padding-right: 10px; border: 0px;" />
+
 **Speakerboxxx**  
 **Big Boi**
 

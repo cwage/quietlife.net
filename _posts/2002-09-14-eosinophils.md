@@ -35,4 +35,4 @@ These cells are easily distinguished by their relatively large granules that tak
 
 Stay tuned for next month's installment! Stay in school!
 
-² [Eosinophil](http://www.kumc.edu/instruction/medicine/pathology/ed/keywords/kw_eosinoph.html)**
+<a id="cite1"></a>² [Eosinophil](http://www.kumc.edu/instruction/medicine/pathology/ed/keywords/kw_eosinoph.html)

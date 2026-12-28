@@ -42,7 +42,7 @@ I am just gonna start archiving these all here:
   * [The Brain][2]
   * [Quadcopter Swarms][3]
   * [Quadcopters throwing a ball.][4] -- replace the balls in this video with severed limbs.
-  * [squishy robots][5]</ul>
+  * [squishy robots][5]
 
  [1]: http://www.physorg.com/news/2011-08-robot-mabel-world-fastest-two-legged.html
  [2]: http://http://blogs.discovermagazine.com/80beats/2011/08/19/a-brainy-new-chip-could-make-computers-more-like-humans/

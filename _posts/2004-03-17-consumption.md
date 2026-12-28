@@ -19,7 +19,6 @@ Over at [HobbsOnline][1], in a [post about the presidential candidates and tax p
 Read the whole thing for the entirity of the context, but in short, a discussion ensued, some of which was civil and some of which was not, wherein I laid my case that although Bush sold his tax cut as a recession-fighting demand-boosting economic measure, it was anything but.  
 <!--more-->
 
-  
 [slartibartfast][3], representing the more civil half of the discourse, was adamant in getting me to elaborate both on what I thought was wrong with Bush's tax policy as well as what I would do differently. Inevitably, the discussion meandered towards the largest criticism of the Bush tax cuts: that they are heavily tilted to the rich. While some even try to debate this (which is quite silly), the more reasonable debate is whether or not giving money to the rich is an effective way to boost aggregate demand in the economy. I claimed that it was not, laying out an off-the-cuff layman's view of my opinion of reaganomics' (lack of) success as well as some common-sense as for why I believe that:
 
 > Here's what I mean. Say that you have $1000 in tax cuts to distribute. Let's assume the cost of living per some arbitrary unit of time is $100.
@@ -86,10 +85,9 @@ So, more evidence, albeit less conclusive. Bear in mind, I am no economist, but 
 
 * * *
 
-<a name="REF1">1 Aggregate Consumption and the Distribution of Income in the United Kingdom: An Econometric Analysis<br /> V. K. Borooah; D. R. Sharpe<br /> The Economic Journal, Vol. 96, No. 382. (Jun., 1986), pp. 449-466.</p> 
+<p id="REF1">1 Aggregate Consumption and the Distribution of Income in the United Kingdom: An Econometric Analysis<br /> V. K. Borooah; D. R. Sharpe<br /> The Economic Journal, Vol. 96, No. 382. (Jun., 1986), pp. 449-466.</p>
 
-<p>
-  <a name="REF2">2 Distribution Effects and the Aggregate Consumption Function<br /> Alan S. Blinder<br /> The Journal of Political Economy, Vol. 83, No. 3. (Jun., 1975), pp. 447-476.</p>
+<p id="REF2">2 Distribution Effects and the Aggregate Consumption Function<br /> Alan S. Blinder<br /> The Journal of Political Economy, Vol. 83, No. 3. (Jun., 1975), pp. 447-476.</p>
 
  [1]: http://billhobbs.com/
  [2]: http://billhobbs.com/hobbsonline/003421.html

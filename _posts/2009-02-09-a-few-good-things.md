@@ -32,7 +32,7 @@ I had a pretty shitty couple of weeks, but there are some good things:
       * [Telefon Tel Aviv - Immolate Yourself][10] -- dunno about this, but it sounded okay, so I got it.
       * [The BPA -- I Think We're Gonna Need A Bigger Boat][11] -- apparently this is a new Fatboy Slim, with a bunch of guest vocalists. Iggy Pop, Martha Wainwright, David Byrne. Can they carry the album? I dunno, we'll see.
       * [The Ruby Suns][12] -- I liiiike harmony. [insert drooling here].
-      * Lastly, I am taking the last three days of this week off, so tomorrow is Friday for me. Phew.</ul>
+  * Lastly, I am taking the last three days of this week off, so tomorrow is Friday for me. Phew.
 
  [1]: http://en.wikipedia.org/wiki/The_Origins_of_Virtue
  [2]: http://www.emusic.com/album/-Djin-Djin-MP3-Download/11032007.html

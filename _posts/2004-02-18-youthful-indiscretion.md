@@ -39,17 +39,18 @@ In my haste to write it up at the time, I left out some of the more outrageous d
   * It turned out the mother of the girl having the party was home, but asleep, evidently. They woke her up to let her know what was going on. Cool, right? Then they took her out to the street in handcuffs. Not cool.
   * They had all of the girls handcuffed in a circle sitting in the street, for some reason, while Will and I were locked in the squadcar for **several hours**.
   * Out of the 6 or so cars that were parked on the street, they only towed two: mine and a friend's. Both BMW's. What the hell?
-  * Did I mention I sat locked in a squad car for two hours without being read my rights or even told I was being detained? </ul> 
-    Anyways, it was a wild experience, and I can laugh about it now. Well, I laughed about it then, too, actually, much to the dismay of my friend Will, who was with me in the squadcar, who was totally freaking out because he actually **was** drunk.
-    
-    Most of the kids that got arrested opted to all use a friend's father as their lawyer and they worked out some sort of community service deal. That wasn't good enough for me, because I didn't do a damn thing wrong except tell the truth. So we had a friend who was a pretty good corporate lawyer that wanted to do some criminal law for the hell of it. He was pretty excited about it, evidently, but he never got a chance.
-    
-    When we showed up for court, it was a pretty quick affair. The cops never showed up to testify and they dropped all charges, presumably because they knew that not only did they not have a case, some of us probably had grounds to take **them** to court.
-    
-    How could SayUncle's advice have helped me then? Namely, this:
-    
-    *1 - Keep your mouth shut.* -- Unfortunately, this includes even telling the truth.
-    
-    Never underestimate the power of authorities with too much time on their hands. Oh well, live and learn.
+  * Did I mention I sat locked in a squad car for two hours without being read my rights or even told I was being detained?
+
+Anyways, it was a wild experience, and I can laugh about it now. Well, I laughed about it then, too, actually, much to the dismay of my friend Will, who was with me in the squadcar, who was totally freaking out because he actually **was** drunk.
+
+Most of the kids that got arrested opted to all use a friend's father as their lawyer and they worked out some sort of community service deal. That wasn't good enough for me, because I didn't do a damn thing wrong except tell the truth. So we had a friend who was a pretty good corporate lawyer that wanted to do some criminal law for the hell of it. He was pretty excited about it, evidently, but he never got a chance.
+
+When we showed up for court, it was a pretty quick affair. The cops never showed up to testify and they dropped all charges, presumably because they knew that not only did they not have a case, some of us probably had grounds to take **them** to court.
+
+How could SayUncle's advice have helped me then? Namely, this:
+
+*1 - Keep your mouth shut.* -- Unfortunately, this includes even telling the truth.
+
+Never underestimate the power of authorities with too much time on their hands. Oh well, live and learn.
 
  [1]: http://saysuncle.com/archives/002101.html#002101

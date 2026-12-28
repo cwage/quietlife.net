@@ -30,104 +30,80 @@ You can clearly see that everyone's income tax rate went down, but the **share**
 That the highest quintile is actually paying more income tax is what a lot of conservatives are harping on when they accuse the SCLM of presenting an incomplete picture of the CBO report. But, the truth is that the CBO report includes the complete picture, and they want us to ignore it. How is it that the tax burden was shifted to the middle class if the rich are actually paying more income tax? Easy: payroll taxes. This is best illustrated by a very crude, simplified example:
 
 <table style="font-family: sans-serif; border-collapse: collapse;" cellspacing="0">
-  <colgroup> <col style="" title="Hypothetical Person"/> <col style="border-right: 1px solid silver; " title="Income" /> <col style="border-right: 1px solid silver;" title="Payroll Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Income Tax Rate" /> <col style="border-right: 1px solid silver;" title="Income Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Total Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Tax burden" /> <col style="" title="Tax share" /> </colgroup> <caption style="text-align: left; caption-side: top; font-variant: small-caps; font-weight: bold; font-family: serif; font-size: larger;"> Before Tax Cuts<br /> </caption> 
-  
+  <colgroup> <col style="" title="Hypothetical Person"/> <col style="border-right: 1px solid silver; " title="Income" /> <col style="border-right: 1px solid silver;" title="Payroll Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Income Tax Rate" /> <col style="border-right: 1px solid silver;" title="Income Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Total Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Tax burden" /> <col style="" title="Tax share" /> </colgroup> <caption style="text-align: left; caption-side: top; font-variant: small-caps; font-weight: bold; font-family: serif; font-size: larger;"> Before Tax Cuts<br /> </caption>
   <tr style="border-bottom: 2px solid #000000; font-size: 90%;">
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Income <br /> ($/yr)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Payroll <br /> Taxes Owed <br /> ($)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Income <br /> Tax Rate <br /> (%)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Income <br /> Taxes Owed <br /> ($)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Total <br /> Taxes Owed <br /> ($)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Tax Burden <br /> (% of income)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Tax Share <br /> (% of tax revenue)
     </th>
   </tr>
-  
   <tr style="border-bottom: 1px solid gray;" >
     <td style="padding-right: 2em; padding-left: 0.5em; vertical-align: top; white-space: nowrap; ">
       Imaginary Rich Guy
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right; ">
       200000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       20000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       60
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       120000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       140000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       70
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       82.35294118
     </td>
   </tr>
-  
   <tr style="border-bottom: 1px solid gray;" >
     <td style="padding-right: 2em; padding-left: 0.5em; vertical-align: top; white-space: nowrap; ">
       Imaginary Middle-Class Guy
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       50000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right; ">
       20000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center; ">
       20
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right; ">
       10000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       30000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       60
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       17.64705882
     </td>
@@ -137,104 +113,80 @@ That the highest quintile is actually paying more income tax is what a lot of co
 
 
 <table style="font-family: sans-serif; border-collapse: collapse;" cellspacing="0">
-  <colgroup> <col style="" title="Hypothetical Person"/> <col style="border-right: 1px solid silver; " title="Income" /> <col style="border-right: 1px solid silver;" title="Payroll Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Income Tax Rate" /> <col style="border-right: 1px solid silver;" title="Income Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Total Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Tax burden" /> <col style="" title="Tax share" /> </colgroup> <caption style="text-align: left; caption-side: top; font-variant: small-caps; font-weight: bold; font-family: serif; font-size: larger;"> After Tax Cuts<br /> </caption> 
-  
+  <colgroup> <col style="" title="Hypothetical Person"/> <col style="border-right: 1px solid silver; " title="Income" /> <col style="border-right: 1px solid silver;" title="Payroll Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Income Tax Rate" /> <col style="border-right: 1px solid silver;" title="Income Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Total Taxes Owed" /> <col style="border-right: 1px solid silver;" title="Tax burden" /> <col style="" title="Tax share" /> </colgroup> <caption style="text-align: left; caption-side: top; font-variant: small-caps; font-weight: bold; font-family: serif; font-size: larger;"> After Tax Cuts<br /> </caption>
   <tr style="border-bottom: 2px solid #000000; font-size: 90%">
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Income <br /> ($/yr)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Payroll <br /> Taxes Owed <br /> ($)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Income <br /> Tax Rate <br /> (%)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Income <br /> Taxes Owed <br /> ($)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Total <br /> Taxes Owed <br /> ($)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Tax Burden <br /> (% of income)
     </th>
-    
     <th style="vertical-align: bottom; padding-left: 0.75em; padding-right: 0.75em;">
       Tax Share <br /> (% of tax revenue)
     </th>
   </tr>
-  
   <tr style="border-bottom: 1px solid gray;">
     <td style="padding-right: 2em; padding-left: 0.5em; vertical-align: top; white-space: nowrap; ">
       Imaginary Rich Guy
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       200000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       20000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       40
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       80000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       100000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       50
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       80
     </td>
   </tr>
-  
   <tr>
     <td style="padding-right: 2em; padding-left: 0.5em; vertical-align: top; white-space: nowrap; ">
       Imaginary Middle-Class Guy
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       50000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       20000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       10
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       5000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       25000
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: center;">
       50
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       20
     </td>
@@ -244,44 +196,35 @@ That the highest quintile is actually paying more income tax is what a lot of co
 
 
 <table style="font-family: sans-serif; border-collapse: collapse;" cellspacing="0">
-  <colgroup> <col style="" title="Hypothetical Person" /> <col style="border-right: 1px solid silver; " title="Change in Tax Burden" /> <col style="border-right: 1px solid silver; " title="Change in Tax Share" /> </colgroup> <caption style="text-align: left; caption-side: top; font-variant: small-caps; font-weight: bold; font-family: serif; font-size: larger;"> Changes<br /> </caption> 
-  
+  <colgroup> <col style="" title="Hypothetical Person" /> <col style="border-right: 1px solid silver; " title="Change in Tax Burden" /> <col style="border-right: 1px solid silver; " title="Change in Tax Share" /> </colgroup> <caption style="text-align: left; caption-side: top; font-variant: small-caps; font-weight: bold; font-family: serif; font-size: larger;"> Changes<br /> </caption>
   <tr style="border-bottom: 2px solid #000000; font-size: 90%">
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
     </td>
-    
     <th style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       Change in Tax Burden <br /> (% of income)
     </th>
-    
     <th style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       Change in Tax Share <br /> (% of tax revenue)
     </th>
   </tr>
-  
   <tr>
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: left;">
       Imaginary Rich Guy
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       -20
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       -2.352941176
     </td>
   </tr>
-  
   <tr>
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: left;">
       Imaginary Middle-Class Guy
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       -10
     </td>
-    
     <td style="padding-right: 0.5em; padding-left: 0.5em; vertical-align: top; text-align: right;">
       2.352941176
     </td>

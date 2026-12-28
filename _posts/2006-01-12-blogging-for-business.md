@@ -23,7 +23,7 @@ Some joker in the back at some point asked a question (I am paraphrasing, I can'
 Comment-spam as a topic came up several times, during the roundtable discussion, as well as while mingling. With the tools out there these days, there's really no reason to be putting up with comment-spam. I'd encourage anyone having a serious problem to do a few things:
 
   1. Move your blog to a platform that supports more advanced comment-spam prevention methods. This would include pretty much any of the bigger blogging services ([Livejournal][6], [WordPress][7], [Typepad][8], etc.) or just using software that include this functionality or support plugins that do ([Movable Type][9], [WordPress][10], etc.).
-  2. If you're using WordPress, I'd encourage you to check out [WordVerify][11], the little anti-spam plugin I wrote for WordPress. It's proven remarkably effective for me so far. Though, it won't defeat spamming that utilizes a [human element][12], a topic that Rex brought up. Though that seems to be pretty rare at this stage.</ul>
+  2. If you're using WordPress, I'd encourage you to check out [WordVerify][11], the little anti-spam plugin I wrote for WordPress. It's proven remarkably effective for me so far. Though, it won't defeat spamming that utilizes a [human element][12], a topic that Rex brought up. Though that seems to be pretty rare at this stage.
 
  [1]: http://www.technologycouncil.com/news.php?viewStory=946
  [2]: http://www.rexblog.com/

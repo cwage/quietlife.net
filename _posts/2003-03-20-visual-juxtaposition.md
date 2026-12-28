@@ -17,17 +17,14 @@ tags:
     <td>
       <img src="/images/Denver_big.jpg" alt="image of Denver candlelight vigil:" />
     </td>
-    
     <td>
       <img height="200" width="300" src="/images/baghdad.jpg" alt="image of Baghdad smoking" />
     </td>
   </tr>
-  
   <tr>
     <td align="center">
       Candlelight Peace Vigil. Denver, March 16th
     </td>
-    
     <td align="center">
       Baghdad, March 20
     </td>

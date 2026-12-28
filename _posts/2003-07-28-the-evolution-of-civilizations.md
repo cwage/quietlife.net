@@ -45,6 +45,6 @@ Quigley's style is quirky and endearing. He takes his commitment to developing a
 
 <span class="quote" style="color: #DD0000;">NOTE: I am interested in Quigley as a person, although I haven't been able to find much in the way of a biography, or really any information about him at all. A <a href="http://www.google.com/search?num=100&#038;hl=en&#038;lr=&#038;ie=UTF-8&#038;oe=utf-8&#038;safe=off&#038;q=%22carroll+quigley%22&#038;btnG=Google+Search">google search</a> for "Carroll Quigley" seems to turn up mostly reviews of his books, and many "new world order" references and conspiracy theories. Evidently Clinton was a student of Quigley's, so you find a lot of stuff accusing Clinton of right-wing leanings and globalization conspiracies. I find it intriguing (and laughable). If anyone knows anything more about this, or has any opinions on Quigley, let me know!.</span>
 
- [1]: http://www.amazon.com/exec/obidos/search-handle-url/index=books&field-author=Carroll Quigley, Harry J. Hogan/104-2637081-4867106
+ [1]: http://www.amazon.com/exec/obidos/search-handle-url/index=books&field-author=Carroll%20Quigley,%20Harry%20J.%20Hogan/104-2637081-4867106
  [2]: http://www.amazon.com/exec/obidos/ASIN/094500110X/
  [3]: http://www.amazon.com/exec/obidos/ASIN/0945001010/

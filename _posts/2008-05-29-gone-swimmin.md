@@ -30,3 +30,6 @@ If they really wanted to change the perception of the river, they might consider
 [<img src="http://farm3.static.flickr.com/2243/2419265897_b9ccae8b6e.jpg" width="357" height="500" alt="Mmmmm" />][2]
 
 Just sayin'.
+
+ [1]: http://www.nashvillepost.com/news/2008/5/29/civic_leaders_plan_on_being_in_over_their_heads
+ [2]: http://www.flickr.com/photos/cwage/2419265897/ "Mmmmm by cwage, on Flickr"

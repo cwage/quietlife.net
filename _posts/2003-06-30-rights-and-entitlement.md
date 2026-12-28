@@ -15,11 +15,10 @@ tags:
 In a two-part post, [Rich Hailey][1] paints a picture of the modern liberal, with broad, sweeping strokes. [Part 1][2], and [part 2][3]. He claims that liberal beliefs are founded on a lie. He is wrong.  
 <!--more-->
 
-  
 I quote:
 
 <div class="quote">
-  "As human beings, we have rights," the libs cry. "We have a right to this and a right to that, and it is our God-given right to demand the other thing too, (unless we're atheist, in which case we can still demand the other thing, we just don't try to determine the basis for it.)"</p> 
+  <p>"As human beings, we have rights," the libs cry. "We have a right to this and a right to that, and it is our God-given right to demand the other thing too, (unless we're atheist, in which case we can still demand the other thing, we just don't try to determine the basis for it.)"</p>
   
   <p>
     ...

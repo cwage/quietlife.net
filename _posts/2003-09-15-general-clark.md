@@ -19,4 +19,4 @@ The excitement this man tends to generate is not unjustified. This is a guy that
 Personally, I think a Clark/Dean ticket would be the best option. Why? Clark's biggest influence will be in reigning in the undecideds votes, and the moderate/centrist/conservative democrat votes. This influence will be best magnified by a presidential candidate. Dean's biggest influence is his hard-earned, loyal grassroots following. I don't think Dean's following would go anywhere if he was in the VP slot on a ticket, but I do think that Clark's influence would be muted as VP.
 
  [1]: http://www.michaelmoore.com/words/message/index.php?messageDate=2003-09-12
- [2]: http://www.digitalclark.com/#Real Time with Bill Maher - HBO - September 5, 2003
+ [2]: http://www.digitalclark.com/#Real%20Time%20with%20Bill%20Maher%20-%20HBO%20-%20September%205,%202003
