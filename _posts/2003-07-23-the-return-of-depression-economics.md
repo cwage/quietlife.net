@@ -12,7 +12,7 @@ categories:
 tags:
   - books
 ---
-<amazon asin="039304839X">
+<!-- amazon asin="039304839X" -->
 
 Despite the ominous title, this book is not all doom & gloom. Instead, Krugman plainly lays out his case for the return of economic circumstances very representative of the depression-era 1930s in the emerging markets of our global economy. He hints that their fate isn't so far-removed from ours, and that there are important lessons to be learned. Krugman's straightforward and unpretentious style is as apparent and helpful as ever, making this book enjoyable by economists and laypersons alike.
 

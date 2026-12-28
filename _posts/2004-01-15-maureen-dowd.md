@@ -20,7 +20,8 @@ Maureen Dowd's last two columns in the [New York Times][1]:
 > 
 > January 11, 2004  
 > **The Argyle General**  
-> Trying to soften his image and lure female voters in New Hampshire, Gen. Wesley Clark switched from navy suits to argyle sweaters. </p>
+> Trying to soften his image and lure female voters in New Hampshire, Gen. Wesley Clark switched from navy suits to argyle sweaters.
+
 Can someone please explain to me why she isn't fired yet? Thanks.
 
  [1]: http://www.nyt.com/

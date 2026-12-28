@@ -19,7 +19,7 @@ It's a little pointless without the context of the article, so if you want, read
 Here it is, anyway:
 
 <div class="quote">
-  Subject: regarding Rick Bragg's "American Scene" -- For a vegetable, I'll Have White Gravy<br /> To: gqmag@aol.com<br /> Date: Mon, 22 Apr 2002 23:26:34 -0500</p> 
+  <p>Subject: regarding Rick Bragg's "American Scene" -- For a vegetable, I'll Have White Gravy<br /> To: gqmag@aol.com<br /> Date: Mon, 22 Apr 2002 23:26:34 -0500</p>
   
   <p>
     As a southern man, I am disturbed that Rick Bragg paints a portrait of<br /> the ideal southern man as a hedonistic, self-indulgent gourmand. I<br /> grew up in the south, and I enjoy and appreciate a good meat-n-three<br /> as I do any other cuisine. However, I also plan on living past 50.
@@ -34,6 +34,7 @@ Here it is, anyway:
   </p>
   
   <p>
-    --Chris Wage<br /> cwage@place.org<br /> http://chris.agenteight.com/ </div>
+    --Chris Wage<br /> cwage@place.org<br /> http://chris.agenteight.com/</p>
+</div>
 
  [1]: http://www.gq.com/

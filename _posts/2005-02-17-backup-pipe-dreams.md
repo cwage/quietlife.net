@@ -35,37 +35,30 @@ If all of those assumptions hold true, that would mean I could buy, say, 3 200G 
     <td>
       SATA Dual Drive Aluminum Enclosure:
     </td>
-    
     <td>
       $290
     </td>
   </tr>
-  
   <tr>
     <td>
       200G SATA drives * 3
     </td>
-    
     <td>
       ~$400
     </td>
   </tr>
-  
   <tr>
     <td>
       2 extra trays
     </td>
-    
     <td>
       $60
     </td>
   </tr>
-  
   <tr>
     <td>
       <b>Total:</b>
     </td>
-    
     <td>
       <b>$750</b>
     </td>

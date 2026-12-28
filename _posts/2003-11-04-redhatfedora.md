@@ -22,9 +22,6 @@ As a long-time [Debian advocate][1], I have only one thing to say:
 
 <!--more-->
 
-  
-
-
 <center>
   <img alt="nelson.gif" src="http://quietlife.net/images/nelson2-old.gif" width="218" height="161" border="0" />
 </center>
@@ -33,10 +30,7 @@ As a long-time [Debian advocate][1], I have only one thing to say:
   <p>
     Ha ha!
   </p>
-  
-  <p>
-    </center>
-  </p>
+</center>
   
   <p>
     But seriously, it looks like Redhat is splitting into <a href="http://redhat.com/apps/redirect.apm/software/rhel/?rhpage=/index.html/ent_rhel**">Redhat Enterprise Server</a>, which will cost butt-loads of money, and <a href="http://fedora.redhat.com/">Fedora</a>, which will be community-supported and free. From Fedora's website:

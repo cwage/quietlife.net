@@ -56,4 +56,6 @@ Ranked in order from worst to best:
   
   <li>
     Pepperfire. <p>
-      That's right, Pepperfire. It's very possible I'm suffering from sample bias because Pepperfire is so close to my house, but it's my favorite. Pepperfire won my heart with their chicken, which originally was very lightly battered -- and I was able to convince myself made it healthier somehow. Although they have since backed away from this recipe to a more traditional battered chicken, the fantastic mix of flavor and heat hasn't changed. Their heat levels are not to be toyed with. They recently ratcheted up the heat (i think), and their XX Hot is a day-ruiner -- take my word for it. </li> </ol>
+      That's right, Pepperfire. It's very possible I'm suffering from sample bias because Pepperfire is so close to my house, but it's my favorite. Pepperfire won my heart with their chicken, which originally was very lightly battered -- and I was able to convince myself made it healthier somehow. Although they have since backed away from this recipe to a more traditional battered chicken, the fantastic mix of flavor and heat hasn't changed. Their heat levels are not to be toyed with. They recently ratcheted up the heat (i think), and their XX Hot is a day-ruiner -- take my word for it.</p>
+  </li>
+</ol>

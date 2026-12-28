@@ -27,17 +27,14 @@ Now, let's talk about misplaced foglights. Let's talk about big honking gas-guzz
     <td width="50%" align="center">
       <img src="/images/good_foglights.jpg" alt="example of good foglights on a BMW M5" />
     </td>
-    
     <td width="50%" align="center">
       <img src="/images/bad_foglights.jpg" alt="example of bad foglights on a GMC" />
     </td>
   </tr>
-  
   <tr>
     <td align="center">
       Good foglights.
     </td>
-    
     <td align="center">
       Bad foglights.
     </td>

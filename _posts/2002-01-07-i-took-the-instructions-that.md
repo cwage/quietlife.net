@@ -23,5 +23,5 @@ Wish me luck!
 I'm sure there will be addendum chronicling my success or.. gasp.. failure.
 
  [1]: mailto:mgallagher@langan.com
- [2]: http://www.fortunecity.com/silverstone/lancia/58/technical_school/engine/tech_engine_packaging.htm#1st gen VR6
+ [2]: http://www.fortunecity.com/silverstone/lancia/58/technical_school/engine/tech_engine_packaging.htm#1st%20gen%20VR6
  [3]: http://chris.agenteight.com/vr6/coilpack.html

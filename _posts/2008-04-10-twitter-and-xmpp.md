@@ -24,9 +24,10 @@ A chain of thought I had this morning:
   * Twitter is not magic technology --[XMPP and SMS gateways could basically do everything it does now][3].
   * That's nice and all, but Twitter has the user-base.
   * [XMPP][4] has a track record of being Really Cool Technology that languishes in obscurity due to its lack of user-friendly implementations and wide user-base adoption. 
-      *   * [Google][5] saved XMPP from a similar languishing death in the world of Instant Messaging by adopting this open standard as the basis for [Google Talk][6].
-          * **Conclusion:** Google needs to re-factor Google Talk to be/add a twitter-alike service.</ul> 
-        Maybe?
+  * [Google][5] saved XMPP from a similar languishing death in the world of Instant Messaging by adopting this open standard as the basis for [Google Talk][6].
+  * **Conclusion:** Google needs to re-factor Google Talk to be/add a twitter-alike service.
+
+Maybe?
 
  [1]: http://www.twitter.com/
  [2]: http://chris.quietlife.net/2008/01/31/twitter/

@@ -42,7 +42,6 @@ Miscellaneous notes: I got the new Destroyer record. It's boring. Much like the 
   * [Tobias Froberg - Somewhere in the City][2] -- Simon/Garfunkel-esque type singer/songwriter rock/folk. Another scandinavian guy. I am not sure what it is about the scandinavians, but when they produce singer/songwriter stuff that I'd normally write off as a wankfest, they get a pass. Why is that?
   * [Camera Obscura][3] - Let's Get Out of This Country -- new album by camera obscura. Predictable and similar to their other stuff, but enjoyable.
   * Listening to a lot of Scott Joplin lately. I can't stop listening to *Bethena* -- he wrote this after his wife died two months after their wedding, and despite being a rag waltz, it's heartbreakingly sad: 
-    </li> </ul>
 
  [1]: http://en.wikipedia.org/wiki/Elza_Soares
  [2]: http://www.emusic.com/album/Tobias-Froberg-Somewhere-In-The-City-MP3-Download/10948834.html

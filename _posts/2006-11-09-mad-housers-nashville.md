@@ -50,12 +50,13 @@ In addition to volunteers, there are some other things we need:
   * Roll roofing, roofing tacks
   * Doors and hinges (solid core doors only, please)
   * Hammers, saws, tape measures, string lines, and other carpentry tools
-  * Firewood</liI> 
-      * Caulking materials
-      * Industrial garbage bags</ul> 
-    Again, if you're at all interested, **please** join us at the meeting. If you have any friends/family that you think would be interested, pass this on to them. RSVP is not required, but feel free to let me know if you plan on attending so we can get a feel for attendance.
-    
-    Please come on out -- if you've ever wanted to do something about Nashville's growing homeless problem, this is a way you can contribute -- even if it's just on the occasional Saturday morning. If you have any further questions, don't hesitate to leave a comment or [e-mail me][7]. Also be sure to check out the [Mad Housers' Website][8], [this article][9] in the AJC and [this interview][10] with former President Nick Hess.
+  * Firewood
+  * Caulking materials
+  * Industrial garbage bags
+
+Again, if you're at all interested, **please** join us at the meeting. If you have any friends/family that you think would be interested, pass this on to them. RSVP is not required, but feel free to let me know if you plan on attending so we can get a feel for attendance.
+
+Please come on out -- if you've ever wanted to do something about Nashville's growing homeless problem, this is a way you can contribute -- even if it's just on the occasional Saturday morning. If you have any further questions, don't hesitate to leave a comment or [e-mail me][7]. Also be sure to check out the [Mad Housers' Website][8], [this article][9] in the AJC and [this interview][10] with former President Nick Hess.
 
  [1]: http://madhousers.org/
  [2]: http://www.madhousers.org/shelter.shtml

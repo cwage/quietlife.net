@@ -17,7 +17,6 @@ There's an [interesting article][1] in the NYT this morning about Subaru's move 
 Why? Because the federal restrictions for "light trucks" (which most SUVs qualify as) are much less stringent, allowing Subaru to expand the application of turbochargers, which reduce fuel efficiency, as well as other tweaks, like a tinted rear-window, which aren't allowed on passenger cars.  
 <!--more-->
 
-  
 Aside from the obvious implications that lessened fuel efficiency has on our economic (and environmental) situation, there are safety issues to consider. Subaru claims that the changes are "technical" in nature, and will retain its marketability as an alternative to an SUV:
 
 > Subaru, a unit of Fuji Heavy Industries, says the new Outback, which will make its debut next month at the Chicago auto show and go on sale this spring, will retain its not-an-S.U.V. image because the changes being made are technical in nature. What customers will notice will be the new Outback's glossier look, executives said. Further, the base model will be more fuel efficient than the current version. 
@@ -36,19 +35,22 @@ There are many factors considered by the NHTSA to encompass compability, includi
 
 To quantify the effects of growing incompability between cars and LTVs, the NHTSA initiated several studies recently. Using data from the 2001 FARS (Fatility Analysis Reporting System), the NHTSA came to some startling conclusions about the impact of LTVs on fatality in vehicle collisions:
 
-<img alt="fatalities.png" src="http://quietlife.net/images/fatalities.png" width="402" height="312" border="0" />  
+<img alt="fatalities.png" src="http://quietlife.net/images/fatalities.png" width="402" height="312" border="0" />
+
 Source: NHTSA [<sup>2</sup>][5]
 
 The driver fatality ratio in the third column is derived by comparing the number of driver fatalities in the cars versus that of the LTV. What this chart indicates is that **in frontal collisions involving a car and an LTV, there are almost four times the number of driver fatalities in the car than in the LTV.**
 
 Further, this ratio was calculated for specific LTVs for front-to-front impacts:
 
-<img alt="front-LTV-to-car.png" src="http://quietlife.net/images/front-LTV-to-car.png" width="386" height="251" border="0" />  
+<img alt="front-LTV-to-car.png" src="http://quietlife.net/images/front-LTV-to-car.png" width="386" height="251" border="0" />
+
 Source: NHTSA [<sup>3</sup>][6]
 
 as well as side-impacts:
 
-<img alt="side-impact.png" src="http://quietlife.net/images/side-impact.png" width="421" height="248" border="0" />  
+<img alt="side-impact.png" src="http://quietlife.net/images/side-impact.png" width="421" height="248" border="0" />
+
 Source: NHTSA [<sup>4</sup>][7]
 
 I think from this it's clear that the trend of "light truck"-ification we are seeing in the automotive world has dire implications for the safety of those of us driving a car.
@@ -59,10 +61,10 @@ So what's the answer? If your answer is "buy an SUV", I can't say I blame you (o
   2. To address the problems with headlight glare, the NHTSA is proposing modifications to [FMVSS #108][8] to enforce headlight mounting height restrictions.
   3. Reforms of [CAFE][9] (Corporate Average Fuel Economy) are also being considered to increase the incentive of improving fuel economy.
 
-<a name="ref1" />1 http://www.nhtsa.dot.gov/hot/rollover/Index.html</a>  
-<a name="ref2" />2 http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/</a> (PDF)  
-<a name="ref3" />3 http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/</a> (PDF)  
-<a name="ref4" />4 http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/</a> (PDF)
+<a id="ref1" href="http://www.nhtsa.dot.gov/hot/rollover/Index.html">1 http://www.nhtsa.dot.gov/hot/rollover/Index.html</a><br />
+<a id="ref2" href="http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/">2 http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/</a> (PDF)<br />
+<a id="ref3" href="http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/">3 http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/</a> (PDF)<br />
+<a id="ref4" href="http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/">4 http://www-nrd.nhtsa.dot.gov/departments/nrd-11/aggressivity/IPTVehicleCompatibilityReport/</a> (PDF)
 
  [1]: http://www.nytimes.com/2004/01/13/automobiles/13SUBA.html
  [2]: http://www.subaru.com/servlet/showroom?model=OUTBACK&command=family

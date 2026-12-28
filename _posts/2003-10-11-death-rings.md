@@ -25,12 +25,10 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
     <td>
       1 Bruegger's Onion Bagel -- <a href="http://www.brueggers.com/PDFs/Traditional_Onion.pdf">Source (PDF)</a>
     </td>
-    
     <td>
       1 Krispy Kreme Original Glazed Donut -- <a href="http://www.krispykreme.com/nutri.pdf">Source (PDF)</a>
     </td>
   </tr>
-  
   <tr>
     <td align="center">
       <table width="250" cellspacing="0" cellpadding="0" border="1" bgcolor="#FFFFFF">
@@ -42,43 +40,36 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                   <font size="4" face="arial" color="black"><b>Nutrition Facts</b></font>
                 </td>
               </tr>
-              
               <tr bgcolor="#000000">
                 <td>
                   <font size="1">&nbsp;</font>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="2" face="arial" color="black"><b>Serving Size 1 bagel (117g)</b><br /> </font>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="2" face="arial" color="black"><b>Amount per serving</b><br /> </font>
                 </td>
               </tr>
-              
               <tr>
                 <td bgcolor="#FF0000">
                   <font size="2" face="arial" color="black"><b>Calories</b>&nbsp;310<br /> </font>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="2" face="arial" color="black">Calories from Fat 20</font>
                 </td>
               </tr>
-              
               <tr bgcolor="#000000">
                 <td>
                   <font size="1">&nbsp;</font>
                 </td>
               </tr>
-              
               <tr>
                 <td align="center">
                   <table width="100%" cellspacing="0" cellpadding="0" border="0">
@@ -87,139 +78,113 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                         <font size="2" face="arial" color="black"><b><br /> % Daily Value<br /> </b> *</font>
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr bgcolor="#00FF00">
                       <td colspan="2" nowrap="nowrap">
                         <b>Total Fat</b> 2g
                       </td>
-                      
                       <td>
                         3%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td colspan="1" nowrap="nowrap">
                         Saturated Fat 0g
                       </td>
-                      
                       <td>
                         0%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="2" nowrap="nowrap">
                         <b>Cholesterol</b> 0g
                       </td>
-                      
                       <td>
                         0%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="2" nowrap="nowrap">
                         <b>Sodium</b> 540mg
                       </td>
-                      
                       <td>
                         22%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr bgcolor="#FF0000">
                       <td colspan="2" nowrap="nowrap">
                         <b>Total Carbohydrate</b> 62g
                       </td>
-                      
                       <td>
                         21%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td colspan="1" nowrap="nowrap">
                         <b>Dietary Fiber</b> 4g
                       </td>
-                      
                       <td>
                         15%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td colspan="2" nowrap="nowrap">
                         Sugars 8g
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="2" nowrap="nowrap">
                         <b>Protein</b> 12g
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
@@ -228,13 +193,11 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                   </table>
                 </td>
               </tr>
-              
               <tr bgcolor="#000000">
                 <td>
                   <font size="1">&nbsp;</font>
                 </td>
               </tr>
-              
               <tr>
                 <td align="center">
                   <table width="250" cellspacing="0" cellpadding="0" border="0">
@@ -242,52 +205,41 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                       <td nowrap="nowrap">
                         <small>Vitamin A</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>0 %</small>
                       </td>
-                      
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>Vitamin C</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>2 %</small>
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="5">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td nowrap="nowrap">
                         <small>Calcium</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>2 %</small>
                       </td>
-                      
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>Iron</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>20 %</small>
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="5">
                         <hr />
@@ -296,7 +248,6 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                   </table>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="1" face="arial" color="black"><br /> *Percent Daily Values are based on a 2,000 calorie diet. Your<br /> daily values may be higher or lower depending on your calorie needs.<br /> </font>
@@ -307,7 +258,6 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
         </tr>
       </table>
     </td>
-    
     <td align="center">
       <table width="250" cellspacing="0" cellpadding="0" border="1" bgcolor="#FFFFFF">
         <tr>
@@ -318,43 +268,36 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                   <font size="4" face="arial" color="black"><b>Nutrition Facts</b></font>
                 </td>
               </tr>
-              
               <tr bgcolor="#000000">
                 <td>
                   <font size="1">&nbsp;</font>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="2" face="arial" color="black"><b>Serving Size 1 Doughnut (52g)</b><br /> </font>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="2" face="arial" color="black"><b>Amount per serving</b><br /> </font>
                 </td>
               </tr>
-              
               <tr>
                 <td bgcolor="#00FF00">
                   <font size="2" face="arial" color="black"><b>Calories</b>&nbsp;200<br /> </font>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="2" face="arial" color="black">Calories from Fat 110</font>
                 </td>
               </tr>
-              
               <tr bgcolor="#000000">
                 <td>
                   <font size="1">&nbsp;</font>
                 </td>
               </tr>
-              
               <tr>
                 <td align="center">
                   <table width="100%" cellspacing="0" cellpadding="0" border="0">
@@ -363,139 +306,113 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                         <font size="2" face="arial" color="black"><b><br /> % Daily Value<br /> </b> *</font>
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr bgcolor="#FF0000">
                       <td colspan="2" nowrap="nowrap">
                         <b>Total Fat</b> 12g
                       </td>
-                      
                       <td>
                         18%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td colspan="1" nowrap="nowrap">
                         Saturated Fat 3g
                       </td>
-                      
                       <td>
                         15%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="2" nowrap="nowrap">
                         <b>Cholesterol</b> 5mg
                       </td>
-                      
                       <td>
                         1%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="2" nowrap="nowrap">
                         <b>Sodium</b> 95mg
                       </td>
-                      
                       <td>
                         4%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr bgcolor="#00FF00">
                       <td colspan="2" nowrap="nowrap">
                         <b>Total Carbohydrate</b> 22g
                       </td>
-                      
                       <td>
                         7%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td colspan="1" nowrap="nowrap">
                         Dietary Fiber less than 1g
                       </td>
-                      
                       <td>
                         2%
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td colspan="2" nowrap="nowrap">
                         Sugars 10g
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="2" nowrap="nowrap">
                         <b>Protein</b> 2g
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="3">
                         <hr />
@@ -504,13 +421,11 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                   </table>
                 </td>
               </tr>
-              
               <tr bgcolor="#000000">
                 <td>
                   <font size="1">&nbsp;</font>
                 </td>
               </tr>
-              
               <tr>
                 <td align="center">
                   <table width="250" cellspacing="0" cellpadding="0" border="0">
@@ -518,52 +433,41 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                       <td nowrap="nowrap">
                         <small>Vitamin A</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>0 %</small>
                       </td>
-                      
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>Vitamin C</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>2 %</small>
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="5">
                         <hr />
                       </td>
                     </tr>
-                    
                     <tr>
                       <td nowrap="nowrap">
                         <small>Calcium</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>6 %</small>
                       </td>
-                      
                       <td>
                         &nbsp;&nbsp;&nbsp;
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>Iron</small>
                       </td>
-                      
                       <td nowrap="nowrap">
                         <small>4 %</small>
                       </td>
                     </tr>
-                    
                     <tr>
                       <td colspan="5">
                         <hr />
@@ -572,7 +476,6 @@ Bagels aren't so full of bad stuff as a regular breakfast? Maybe 30 years ago. T
                   </table>
                 </td>
               </tr>
-              
               <tr>
                 <td>
                   <font size="1" face="arial" color="black"><br /> *Percent Daily Values are based on a 2,000 calorie diet. Your<br /> daily values may be higher or lower depending on your calorie needs.<br /> </font>

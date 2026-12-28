@@ -21,8 +21,8 @@ I figured I'd give a rundown of the plugins I find useful, for his benefit and o
   * [Live Comment Preview][5] -- Uses DHTML to display a live preview of comments at the bottom of the page as they are being typed.
   * [WordPress Feedburner Plugin][6] -- Facilitates redirection of your feed to feedburner.
   * [Google Sitemaps Generator][7] -- Automatically generates a google sitemap for your blog (Mine is [here][8])
-  * [Spell Checker][9] -- I actually rarely use this, because I spell perfektly.</i> 
-      * [WordVerify][10] -- The anti-comment-spam plugin that I wrote.</ul>
+  * [Spell Checker][9] -- I actually rarely use this, because I spell perfektly.
+  * [WordVerify][10] -- The anti-comment-spam plugin that I wrote.
 
  [1]: http://jaxn.org/blog/archives/1437-migrated-to-wordpress.html
  [2]: http://www.wordpress.org/

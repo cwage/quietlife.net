@@ -22,36 +22,35 @@ There's an exhibition next Friday that will include a silent auction to benefit 
 
 <!--more-->
 
-  
-OFF THE WALL PRESENTS:  
-"PORTAL SKIN"  
-ONE NIGHT ONLY- FRIDAY, JULY 21, 2006
-
-OFF THE WALL members and featured guest artist Abby  
-Whisenant, will be exhibiting new work in their sixth  
-show of the series, "Portal Skin." Members include  
-Nashville- based artists, Jenny Baggs, Quinn Dukes,  
-Janet Heilbronn, Mahlea Jones, Jenn Ramsey, Jaime  
-Raybin, and Iwonka Waskowski. New paintings,  
-installation, photography, silk screen prints and  
-sculpture will be exhibited. A silent auction will be  
-held to benefit the Will ClenDening Memorial Fund.  
-This one night exhibition is free and open to the  
-public. The exhibition will take place FRIDAY, JULY  
-21, 2006 FROM 7-11 PM AT MARATHON VILLAGE (1305  
-CLINTON ST.)
-
-ABOUT OFF THE WALL:  
-Off The Wall is a group of independent artists  
-committed to supporting one another through dialogue  
-and opportunities to exhibit artwork. While working  
-individually members are brought together by common  
-aesthetic sensibilities and an interest in developing  
-contemporary approaches in the visual arts. Through  
-presenting new work, Off The Wall seeks to build a  
-reciprocal relationship with the viewer. Each artist  
-displays multiple pieces in order to give the viewer a  
-meaningful look into their unique body of work.  
-Additionally, as members of the Nashville community,  
-Off The Wall supports local non-profit organizations  
-through the auctioning of artworks and donating sales. </blockquote>
+> OFF THE WALL PRESENTS:<br />
+> "PORTAL SKIN"<br />
+> ONE NIGHT ONLY- FRIDAY, JULY 21, 2006
+>
+> OFF THE WALL members and featured guest artist Abby<br />
+> Whisenant, will be exhibiting new work in their sixth<br />
+> show of the series, "Portal Skin." Members include<br />
+> Nashville- based artists, Jenny Baggs, Quinn Dukes,<br />
+> Janet Heilbronn, Mahlea Jones, Jenn Ramsey, Jaime<br />
+> Raybin, and Iwonka Waskowski. New paintings,<br />
+> installation, photography, silk screen prints and<br />
+> sculpture will be exhibited. A silent auction will be<br />
+> held to benefit the Will ClenDening Memorial Fund.<br />
+> This one night exhibition is free and open to the<br />
+> public. The exhibition will take place FRIDAY, JULY<br />
+> 21, 2006 FROM 7-11 PM AT MARATHON VILLAGE (1305<br />
+> CLINTON ST.)
+>
+> ABOUT OFF THE WALL:<br />
+> Off The Wall is a group of independent artists<br />
+> committed to supporting one another through dialogue<br />
+> and opportunities to exhibit artwork. While working<br />
+> individually members are brought together by common<br />
+> aesthetic sensibilities and an interest in developing<br />
+> contemporary approaches in the visual arts. Through<br />
+> presenting new work, Off The Wall seeks to build a<br />
+> reciprocal relationship with the viewer. Each artist<br />
+> displays multiple pieces in order to give the viewer a<br />
+> meaningful look into their unique body of work.<br />
+> Additionally, as members of the Nashville community,<br />
+> Off The Wall supports local non-profit organizations<br />
+> through the auctioning of artworks and donating sales.

@@ -22,7 +22,7 @@ Read on, and enjoy!
 
 <!--more-->
 
-**1. "But your body **needs** carbohydrates!!"**
+**1. "But your body *needs* carbohydrates!!"**
 
 This is a half-truth. Your body doesn't need carbohydrates, your body needs energy. The human body can obtain energy by oxidizing any of the following: carbohydrates, fat, protein, and alcohol. In fact, it's well-known approximately how much energy the body can obtain from each:
 
